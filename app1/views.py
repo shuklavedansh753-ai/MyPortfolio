@@ -31,3 +31,4 @@ def contact(request):
             )
 
     return redirect('/#contact')
+    
