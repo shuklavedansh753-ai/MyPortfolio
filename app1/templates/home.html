@@ -1,522 +1,337 @@
-
 {% load static %}
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Vedansh Shukla | Python Full Stack Developer</title>
-    <meta name="description"
-          content="Explore Vedansh Shukla's portfolio featuring Python, Django, web development, automation, and technology sales.">
-    <meta name="theme-color" content="#080b18">
+    <title>My Portfolio | Python Full Stack Developer</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+    <meta name="description"
+          content="My personal portfolio showcasing my skills, projects, and professional experience.">
 
     <link rel="stylesheet" href="{% static 'app1/style.css' %}">
-    <script src="{% static 'app1/script.js' %}" defer></script>
 </head>
 
 <body>
 
-<canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <!-- Navigation Bar -->
+    <nav>
+        <h2 class="logo">MyPortfolio</h2>
 
-<div class="ambient ambient-one"></div>
-<div class="ambient ambient-two"></div>
-
-<header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-        <a class="logo" href="#home" aria-label="Vedansh Shukla home">
-            <span class="logo-mark">V</span>
-            <span>Vedansh<span class="logo-accent">.</span></span>
-        </a>
-
-        <button class="menu-toggle"
-                id="menuToggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="navLinks">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#experience" class="nav-link">Experience</a>
-            <a href="#skills" class="nav-link">Skills</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#contact" class="nav-link nav-contact">Let's Talk <span>↗</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </div>
     </nav>
-</header>
-
-<main>
-
-    <!-- Hero -->
-    <section id="home" class="hero section-anchor">
-        <div class="hero-grid container">
-
-            <div class="hero-content reveal">
-                <div class="availability">
-                    <span class="status-dot"></span>
-                    Technology · Business · Innovation
-                </div>
-
-                <p class="eyebrow">HELLO, WORLD! I'M</p>
-
-                <h1>Vedansh<br>
-                    <span class="gradient-text">Shukla.</span>
-                </h1>
-
-                <h2 class="hero-role">
-                    Python Full Stack <span>Developer</span>
-                </h2>
-
-                <p class="hero-description">
-                    I build useful digital experiences with Python, Django,
-                    and automation — combining technical thinking with
-                    business development and tech sales.
-                </p>
-
-                <div class="hero-actions">
-                    <a href="#projects" class="btn btn-primary">
-                        Explore My Work <span>↗</span>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        Get In Touch <span>→</span>
-                    </a>
-                </div>
-
-                <div class="hero-meta">
-                    <div>
-                        <span class="meta-symbol">⌘</span>
-                        <span>Python &amp; Django</span>
-                    </div>
-                    <div>
-                        <span class="meta-symbol">✳</span>
-                        <span>Automation &amp; SaaS</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-visual reveal">
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
 
 
-            <div class="profile-frame">
-                <div class="profile-glow"></div>
-                <canvas id="heroParticleCanvas" aria-hidden="true"></canvas>
-            </div>
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <div class="welcome">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>Hello, I'm Vedansh Shukla</h1>
+
+        <h3>Python Full Stack Developer</h3>
+
+        <p>
+            I am passionate about building modern, responsive and
+            user-friendly web applications using Python, Django
+            and modern web technologies. I enjoy solving problems
+            and turning ideas into real-world projects.
+        </p>
 
 
-                <div class="floating-card floating-card-top">
-                    <span class="floating-icon">✦</span>
-                    <div>
-                        <strong>Problem Solver</strong>
-                        <small>Building practical solutions</small>
-                    </div>
-                </div>
+<div class="hero-buttons">
 
-                <div class="floating-card floating-card-bottom">
-                    <span class="code-icon">&lt;/&gt;</span>
-                    <div>
-                        <strong>Developer Mindset</strong>
-                        <small>Learn · Build · Improve</small>
-                    </div>
-                </div>
+    <a href="#projects" class="btn">
+        View My Projects
+    </a>
 
-                <div class="visual-caption">
-                    <span class="caption-line"></span>
-                    <span>CURIOUS BY NATURE. BUILDER BY CHOICE.</span>
-                </div>
-            </div>
+    <a href="#contact" class="btn">
+        Contact Me
+    </a>
 
-        </div>
+    <!-- NEW: Download Resume Button -->
+    <a href="{% static 'app1/resume.pdf' %}"
+       class="btn"
+       target="_blank"
+       rel="noopener">
+        Download Resume
+    </a>
 
-        <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
-            <span></span> SCROLL TO DISCOVER
-        </a>
-    </section>
+</div>
 
-    <!-- About -->
-    <section id="about" class="section section-anchor">
-        <div class="container">
 
-            <div class="section-heading reveal">
-                <p class="eyebrow">A LITTLE ABOUT ME</p>
-                <h2>Technology meets <span class="gradient-text">possibility.</span></h2>
-                <p class="section-subtitle">
-                    I enjoy turning ideas into practical digital solutions.
-                </p>
-            </div>
-
-            <div class="about-grid">
-                <div class="about-card glass-card reveal">
-                    <span class="card-index">01 / ABOUT</span>
-                    <h3>Building with purpose.</h3>
-                    <p>
-                        I'm a technology enthusiast interested in Python,
-                        Django, full-stack web development, and automation.
-                        I enjoy learning new technologies and creating
-                        digital solutions that solve real-world problems.
-                    </p>
-                    <p>
-                        My interests also span marketing, sales, and business
-                        development. I aim to bring these areas together
-                        through clear communication, curiosity, and a
-                        practical approach to problem-solving.
-                    </p>
-                    <a href="#experience" class="text-link">
-                        Discover my journey <span>→</span>
-                    </a>
-                </div>
-
-                <div class="about-highlights reveal">
-                    <article class="highlight-card glass-card">
-                        <span class="highlight-icon">⌘</span>
-                        <div>
-                            <h3>Development</h3>
-                            <p>Python, Django, Flask and web technologies.</p>
-                        </div>
-                    </article>
-
-                    <article class="highlight-card glass-card">
-                        <span class="highlight-icon">⚙</span>
-                        <div>
-                            <h3>Automation</h3>
-                            <p>Exploring smarter workflows and automation.</p>
-                        </div>
-                    </article>
-
-                    <article class="highlight-card glass-card">
-                        <span class="highlight-icon">↗</span>
-                        <div>
-                            <h3>Business &amp; Sales</h3>
-                            <p>Understanding customers and business needs.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section section-anchor">
-        <div class="container">
-
-            <div class="section-heading reveal">
-                <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
-                <h2>Experience that <span class="gradient-text">shapes me.</span></h2>
-                <p class="section-subtitle">
-                    Learning, contributing, and growing through different roles.
-                </p>
-            </div>
-
-            <div class="timeline">
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="experience-card glass-card">
-                        <div class="experience-topline">
-                            <span class="experience-type">BUSINESS DEVELOPMENT · TECH SALES</span>
-                            <span class="experience-date">Sep 2026 – Present</span>
-                        </div>
-                        <h3>Business Development / Tech Sales Intern</h3>
-                        <h4>BrioSync</h4>
-                        <ul>
-                            <li>Develop relationships with clients and business partners.</li>
-                            <li>Identify business opportunities and support sales growth.</li>
-                            <li>Understand customer requirements and recommend technology solutions.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="experience-card glass-card">
-                        <div class="experience-topline">
-                            <span class="experience-type">AUTOMATION</span>
-                            <span class="experience-date">Jun 2026 – Aug 2026</span>
-                        </div>
-                        <h3>Automation Developer Intern</h3>
-                        <h4>Hyrefox Consultants Ltd.</h4>
-                        <ul>
-                            <li>Worked on automation projects and workflow solutions.</li>
-                            <li>Developed a Universal Marketing Automation System.</li>
-                            <li>Communicated with prospective clients.</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="experience-card glass-card">
-                        <div class="experience-topline">
-                            <span class="experience-type">SOFTWARE DEVELOPMENT</span>
-                            <span class="experience-date">Oct 2025 – Dec 2025</span>
-                        </div>
-                        <h3>Software Developer Intern</h3>
-                        <h4>Lucenta Solutions Ltd.</h4>
-                        <ul>
-                            <li>Worked on frontend and backend development projects.</li>
-                            <li>Collaborated and communicated with clients and development teams.</li>
-                        </ul>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section section-anchor">
-        <div class="container">
-
-            <div class="section-heading reveal">
-                <p class="eyebrow">MY TOOLKIT</p>
-                <h2>Skills I bring to the <span class="gradient-text">table.</span></h2>
-                <p class="section-subtitle">
-                    A growing toolkit across software, automation, and business.
-                </p>
-            </div>
-
-            <div class="skill-groups">
-
-                <div class="skill-group glass-card reveal">
-                    <div class="skill-group-heading">
-                        <span class="skill-group-icon">⌘</span>
-                        <div>
-                            <h3>Development</h3>
-                            <p>Building for the web</p>
-                        </div>
-                    </div>
-                    <div class="skills">
-                        <span>Python</span>
-                        <span>Django</span>
-                        <span>Flask</span>
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>Web Development</span>
-                    </div>
-                </div>
-
-                <div class="skill-group glass-card reveal">
-                    <div class="skill-group-heading">
-                        <span class="skill-group-icon">⚙</span>
-                        <div>
-                            <h3>Technology &amp; Systems</h3>
-                            <p>Making workflows smarter</p>
-                        </div>
-                    </div>
-                    <div class="skills">
-                        <span>Build Automation</span>
-                        <span>SaaS</span>
-                        <span>ERP</span>
-                    </div>
-                </div>
-
-                <div class="skill-group glass-card reveal">
-                    <div class="skill-group-heading">
-                        <span class="skill-group-icon">↗</span>
-                        <div>
-                            <h3>Business &amp; Communication</h3>
-                            <p>Connecting technology with people</p>
-                        </div>
-                    </div>
-                    <div class="skills">
-                        <span>Business Development</span>
-                        <span>Marketing Analysis</span>
-                        <span>Tech Sales</span>
-                        <span>Communication</span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section section-anchor">
-        <div class="container">
-
-            <div class="section-heading reveal">
-                <p class="eyebrow">SELECTED WORK</p>
-                <h2>Ideas turned into <span class="gradient-text">projects.</span></h2>
-                <p class="section-subtitle">
-                    A look at what I've built and what I'm exploring.
-                </p>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card glass-card reveal">
-                    <div class="project-visual project-visual-one">
-                        <span class="project-number">PROJECT 01</span>
-                        <div class="project-art">
-                            <span class="art-bracket">&lt;</span>
-                            <span class="art-v">V</span>
-                            <span class="art-bracket">/&gt;</span>
-                        </div>
-                        <span class="project-art-caption">PERSONAL BRAND · WEB</span>
-                    </div>
-
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>Django</span>
-                            <span>Python</span>
-                            <span>CSS</span>
-                        </div>
-                        <h3>Personal Portfolio Website</h3>
-                        <p>
-                            A responsive portfolio showcasing my professional
-                            background, technical interests, projects, and
-                            contact information.
-                        </p>
-                        <a href="https://github.com/shuklavedansh753-ai/MyPortfolio"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            View Source Code <span>↗</span>
-                        </a>
-                    </div>
-                </article>
-
-                <article class="project-card glass-card reveal">
-                    <div class="project-visual project-visual-two">
-                        <span class="project-number">PROJECT 02</span>
-                        <div class="automation-art">
-                            <span class="automation-node node-one">INPUT</span>
-                            <span class="automation-connector"></span>
-                            <span class="automation-node node-two">PROCESS</span>
-                            <span class="automation-connector"></span>
-                            <span class="automation-node node-three">OUTPUT</span>
-                        </div>
-                        <span class="project-art-caption">AUTOMATION · WORKFLOWS</span>
-                    </div>
-
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Automation</span>
-                        </div>
-                        <h3>Python &amp; Automation Projects</h3>
-                        <p>
-                            A space for Python applications and automation
-                            solutions. Add your completed project details,
-                            screenshots, and repository link here.
-                        </p>
-                        <a href="https://github.com/shuklavedansh753-ai"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="project-link">
-                            Explore GitHub <span>↗</span>
-                        </a>
-                    </div>
-                </article>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section section-anchor">
-        <div class="container">
-
-            <div class="contact-panel glass-card reveal">
-                <div class="contact-decoration"></div>
-
-                <div class="contact-content">
-                    <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
-                    <h2>Let's build something <span class="gradient-text">meaningful.</span></h2>
-                    <p>
-                        Have an opportunity, a project idea, or just want to
-                        talk about technology? I'd love to hear from you.
-                    </p>
-
-                    <div class="social-links">
-                        <a href="https://github.com/shuklavedansh753-ai"
-                           target="_blank"
-                           rel="noopener noreferrer">GitHub ↗</a>
-                        <a href="https://www.linkedin.com/"
-                           target="_blank"
-                           rel="noopener noreferrer">LinkedIn ↗</a>
-                    </div>
-                </div>
-
-                <div class="contact-form-wrap">
-                    {% if messages %}
-                        {% for message in messages %}
-                            <p class="success-message">{{ message }}</p>
-                        {% endfor %}
-                    {% endif %}
-
-                    <form action="{% url 'contact' %}"
-                          method="POST"
-                          class="contact-form">
-                        {% csrf_token %}
-
-                        <label for="contact-name">Your name</label>
-                        <input id="contact-name"
-                               type="text"
-                               name="name"
-                               placeholder="Enter your name"
-                               maxlength="100"
-                               autocomplete="name"
-                               required>
-
-                        <label for="contact-email">Email address</label>
-                        <input id="contact-email"
-                               type="email"
-                               name="email"
-                               placeholder="you@example.com"
-                               autocomplete="email"
-                               required>
-
-                        <label for="contact-message">Your message</label>
-                        <textarea id="contact-message"
-                                  name="message"
-                                  placeholder="Tell me what you're thinking..."
-                                  rows="4"
-                                  required></textarea>
-
-                        <button type="submit" class="btn btn-primary form-submit">
-                            Send Message <span>↗</span>
-                        </button>
-                    </form>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-</main>
-
-<footer class="site-footer">
-    <div class="container footer-inner">
-        <a class="logo footer-logo" href="#home">
-            <span class="logo-mark">V</span>
-            <span>Vedansh<span class="logo-accent">.</span></span>
-        </a>
-
-        <p>Designed with curiosity &amp; built with code.</p>
-
-        <p>© 2026 Vedansh Shukla</p>
     </div>
-</footer>
 
-<button id="backToTop"
-        type="button"
-        aria-label="Back to top">
+    <div class="code-panel">
+
+        <div class="code-header">
+            <div class="code-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <span>developer.py</span>
+        </div>
+
+        <div class="code-content">
+            <p><span class="code-purple">class</span> Developer:</p>
+
+            <p class="indent">
+                name = <span class="code-green">"Vedansh Shukla"</span>
+            </p>
+
+            <p class="indent">
+                role = <span class="code-green">"Full Stack Developer"</span>
+            </p>
+
+            <p class="indent">
+                skills = [
+            </p>
+
+            <p class="indent more">
+                <span class="code-green">"Python"</span>,
+                <span class="code-green">"Django"</span>,
+            </p>
+
+            <p class="indent more">
+                <span class="code-green">"HTML"</span>,
+                <span class="code-green">"CSS"</span>
+            </p>
+
+            <p class="indent">]</p>
+
+            <p class="indent">
+                <span class="code-purple">def</span> build(self):
+            </p>
+
+            <p class="indent more">
+                <span class="code-purple">return</span>
+                <span class="code-green">"Great Projects 🚀"</span>
+            </p>
+
+            <div class="code-status">
+                <span></span> Available for opportunities
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+    <span></span>
+</div>
+
+</section>
+
+
+   <!-- About Section -->
+<section id="about" class="section">
+
+    <h2>About Me</h2>
+
+    <p>
+        Hello! I am a technology enthusiast interested in Python,
+        Django, full-stack web development, marketing, and sales.
+        I enjoy learning new technologies and creating useful
+        digital solutions. I aim to combine my technical and
+        communication skills to solve real-world problems.
+    </p>
+
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section">
+
+    <h2>Professional Experience</h2>
+
+    <p class="experience-intro">
+        My professional journey, combining technology,
+        business development, marketing, and sales.
+    </p>
+
+    <div class="experience-card">
+        <h3>Business Development / Tech Sales (Intern)</h3>
+        <h4>BrioSync</h4>
+        <p class="experience-duration">Sep 2026 – Present</p>
+
+        <ul>
+            <li>Develop relationships with clients and business partners.</li>
+            <li>Identify business opportunities and support sales growth.</li>
+            <li>Understand customer requirements and recommend technology solutions.</li>
+        </ul>
+    </div>
+
+    <div class="experience-card">
+        <h3>Automation Developer (Intern)</h3>
+        <h4>Hyrefox Consultants Ltd.</h4>
+        <p class="experience-duration">Jun 2026 – Aug 2026</p>
+
+        <ul>
+            <li>Developed Automation Projects</li>
+            <li>Developed Universal Marketing Automation System</li>
+            <li>Communicate with prospective Clients.</li>
+        </ul>
+    </div>
+
+    <div class="experience-card">
+        <h3>Software Developer (Intern)</h3>
+        <h4>Lucenta Solutions Ltd.</h4>
+        <p class="experience-duration">Oct 2025 – Dec 2025</p>
+
+        <ul>
+            <li>Developed Frontend and Backend Projects</li>
+            <li>Communicate with prospective Clients and Developing Teams.</li>
+        </ul>
+    </div>
+
+</section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <span>Python</span>
+            <span>Django</span>
+             <span>Flask</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Web Development</span>
+            <span>Business Development</span>
+            <span>Software as a Service (SaaS)</span>
+            <span>Marketing Analysis</span>
+            <span>Tech Sales</span>
+            <span>Build Automation</span>
+            <span>Enterprise Resource Planning (ERP)</span>
+            <span>Communication</span>
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A personal portfolio website developed using
+                Python, Django, HTML, and CSS to showcase my
+                skills, projects, and professional background.
+            </p>
+
+            <a href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View on GitHub →
+            </a>
+        </div>
+
+        <div class="project-card">
+            <h3>Python Project</h3>
+
+            <p>
+                This section is for another Python project.
+                Add your project description and repository
+                link when your project is ready.
+            </p>
+
+            <a href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore GitHub →
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Interested in working together or discussing an opportunity?
+            Feel free to send me a message.
+        </p>
+
+        <!-- Display Django success or error messages -->
+        {% if messages %}
+            {% for message in messages %}
+                <p class="success-message">{{ message }}</p>
+            {% endfor %}
+        {% endif %}
+
+        <!-- Contact Form -->
+        <form action="{% url 'contact' %}"
+              method="POST"
+              class="contact-form">
+
+            {% csrf_token %}
+
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   maxlength="100"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email Address"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Write your message here..."
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <!-- Social Links -->
+        <div class="social-links">
+
+            <a href="https://github.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+        <footer>
+        <p>
+            &copy; 2026 Vedansh Shukla. All rights reserved.
+        </p>
+    </footer>
+
+    <button id="backToTop" type="button" aria-label="Back to top">
     ↑
-</button>
+    </button>
+
+<script src="{% static 'app1/script.js' %}" defer></script>
 
 </body>
 </html>
